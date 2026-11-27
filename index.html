@@ -7,153 +7,241 @@
 <title>Lou Cabanat · Gîte de groupe pour 15 personnes à Mérens-les-Vals</title>
 <meta name="description" content="Lou Cabanat, gîte de groupe de 320 m² pour 15 personnes à Mérens-les-Vals (Ariège) : une grande salle avec cheminée et trois appartements indépendants, à 8 km du télécabine d’Ax 3 Domaines.">
 <link rel="icon" href="images/logo-couleur.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/maison.css">
+<link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/lou-cabanat.css">
 </head>
-<body class="page-accueil">
+<body>
+<a class="visuellement-cache" href="#contenu">Aller au contenu</a>
 <div class="entree" aria-hidden="true"><img class="entree__photo" src="images/maison/cheminee.jpg" alt=""><img class="entree__logo" src="images/logo-entree.png" alt=""></div>
-<header class="entete">
-  <a class="marque" href="index.html" aria-label="Lou Cabanat, accueil"><img src="images/logo-couleur.png" alt="" width="640" height="640"><span>Lou Cabanat<small>Mérens-les-Vals · Ariège</small></span></a>
-  <nav class="navigation" aria-label="Menu principal">
-    <a href="index.html" aria-current="page">Accueil</a>
-    <div class="deroulant">
-      <button class="deroulant__bouton" aria-expanded="false">La maison <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-      <div class="deroulant__liste"><a href="la-grande-salle.html"><img src="images/maison/salle.jpg" alt="" loading="lazy" decoding="async"><span><b>La grande salle</b><small>Rez-de-chaussée · pour tout le groupe</small></span></a><a href="appartement-t2.html"><img src="images/t2/salon.jpg" alt="" loading="lazy" decoding="async"><span><b>Le T2</b><small>1er étage · pour 4 personnes</small></span></a><a href="appartement-t3.html"><img src="images/t3/sejour.jpg" alt="" loading="lazy" decoding="async"><span><b>Le T3</b><small>1er étage · pour 5 personnes</small></span></a><a href="grand-t3.html"><img src="images/grand/salon.jpg" alt="" loading="lazy" decoding="async"><span><b>Le grand T3</b><small>2e étage · pour 6 personnes</small></span></a></div>
-    </div>
-    <a href="index.html#alentours">Autour de Mérens</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <div class="entete__actions">
+<div class="entete">
+  <div class="entete__envelop">
+    <a class="entete__logo" href="index.html" aria-label="Lou Cabanat, accueil">
+      <span class="marque logo-clair"><img src="images/logo-blanc.png" alt="" width="640" height="640"><span>Lou Cabanat<small>Mérens-les-Vals</small></span></span>
+      <span class="marque logo-fonce"><img src="images/logo-couleur.png" alt="" width="640" height="640"><span>Lou Cabanat<small>Mérens-les-Vals</small></span></span>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li class="menu__gites"><a href="index.html#maison">La maison<svg class="menu__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="sous-menu"><a href="la-grande-salle.html"><img src="images/maison/salle.jpg" alt="" loading="lazy"><span>La grande salle<small>Rez-de-chaussée · pour tout le groupe</small></span></a><a href="appartement-t2.html"><img src="images/t2/salon.jpg" alt="" loading="lazy"><span>Le T2<small>1er étage · pour 4 personnes</small></span></a><a href="appartement-t3.html"><img src="images/t3/sejour.jpg" alt="" loading="lazy"><span>Le T3<small>1er étage · pour 5 personnes</small></span></a><a href="grand-t3.html"><img src="images/grand/salon.jpg" alt="" loading="lazy"><span>Le grand T3<small>2e étage · pour 6 personnes</small></span></a></div></li>
+        <li><a href="index.html#alentours">Autour de Mérens</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
     <a class="entete__tel" href="tel:+33679815485"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>06 79 81 54 85</span></a>
-    <a class="bouton bouton--plein bouton--petit" href="contact.html" data-obt-reserve>Réserver</a>
-    <button class="menu-mobile" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+    <a class="bouton entete__appel" href="contact.html" data-obt-reserve>Réserver</a>
+    <button class="entete__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+  </div>
+</div>
+<div id="contenu"></div>
+<main>
+<header class="heros">
+  <div class="heros__photo diaporama" data-diaporama>
+    <img class="est-visible" src="images/maison/salle.jpg" alt="La grande salle de Lou Cabanat et sa cheminée" fetchpriority="high">
+    <img src="images/grand/salon.jpg" alt="Le séjour du grand T3">
+    <img src="images/t2/chambre.jpg" alt="Une chambre du T2">
+  </div>
+  <div class="heros__contenu heros__contenu--avec-bande">
+    <a class="note-heros" href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener"><span class="etoiles" aria-hidden="true">★★★★★</span><strong>9,5</strong><span>sur 10 chez Clévacances · label 3 clés</span></a>
+    <h1>Lou Cabanat, <em>une maison pour 15</em></h1>
+    <p class="heros__sous">Une grande salle avec cheminée et trois appartements indépendants, à Mérens-les-Vals, à 8 km du télécabine d’Ax 3 Domaines.</p>
+    <div class="boutons">
+      <a class="bouton" href="contact.html" data-obt-reserve>Réserver en ligne</a>
+      <a class="bouton bouton--clair" href="tel:+33679815485">06 79 81 54 85</a>
+    </div>
   </div>
 </header>
-<main>
-<section class="ouverture" id="top">
-  <div class="ouverture__photos">
-    <img class="est-active" src="images/maison/salle.jpg" alt="La grande salle de Lou Cabanat">
-    <img src="images/grand/salon.jpg" alt="Le séjour du grand T3">
-    <img src="images/t2/chambre.jpg" alt="La chambre du T2">
-  </div>
-  <div class="ouverture__texte">
-    <p class="ouverture__lieu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> Mérens-les-Vals, Haute Ariège</p>
-    <h1>Lou Cabanat, <em>une maison pour 15 personnes</em></h1>
-    <p class="ouverture__sous">Une grande salle avec cheminée et trois appartements indépendants, à 8 km du télécabine d’Ax 3 Domaines.</p>
-    <div class="boutons"><a class="bouton bouton--plein" href="contact.html" data-obt-reserve><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Réserver en ligne</span></a><a class="bouton bouton--trait-clair" href="tel:+33679815485"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>06 79 81 54 85</span></a></div>
-  </div>
-  <a class="ouverture__note" href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener"><b>9,5<small>/10</small></b><span>sur Clévacances<br>Label 3 clés</span></a>
-</section>
 
-<section class="atouts" aria-label="La maison en bref">
-  <ul class="cadre atouts__liste">
-    <li><b>15</b><span>personnes</span></li>
-    <li><b>320 m²</b><span>de pierre et de bois</span></li>
-    <li><b>3</b><span>appartements indépendants</span></li>
-    <li><b>8 km</b><span>du télécabine</span></li>
+<div class="bande-mots" id="mots">
+  <ul class="bande-mots__carte apparait">
+    <li><span class="bande-mots__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></svg></span><span><strong>15 personnes</strong>enfants compris</span></li>
+    <li><span class="bande-mots__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span><strong>3 appartements</strong>et une grande salle</span></li>
+    <li><span class="bande-mots__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-6.5 0-3.6-2.6-5.6-4-8.5-.6 2-1.6 3-3 3.5.3-2.7-.7-5.6-3-7.5.2 3.4-4 6.4-4 12.5C5 19.3 8 22 12 22z"/></svg></span><span><strong>Cheminée</strong>et cuisine de groupe</span></li>
+    <li><span class="bande-mots__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 7-12 4 6 2-3 5 9z"/><path d="m8.2 11 1.8 1.2 1.6-1.4"/></svg></span><span><strong>8 km</strong>du télécabine</span></li>
   </ul>
-</section>
+</div>
 
-<section class="bloc" id="maison">
-  <div class="cadre maison">
-    <div class="maison__texte" data-apparait>
-      <p class="etiquette">Découvrez notre gîte</p>
+<section class="section" id="maison">
+  <div class="envelop">
+    <div class="tete-section apparait">
+      <p class="sur-titre">Découvrez notre gîte</p>
       <h2>Tous sous le même toit, <em>chacun chez soi</em></h2>
-      <p>Une maison de village <strong>entièrement rénovée</strong>, où la pierre et le bois gardent leur charme d’antan.</p>
-      <p>En bas, <strong>la grande salle</strong> réunit tout le monde autour de la table et du feu. Aux étages, <strong>trois appartements indépendants</strong> laissent à chaque famille son espace, sa cuisine et sa salle d’eau.</p>
-      <p class="maison__aide">Cliquez sur un étage pour visiter.</p>
+      <p class="chapeau">En bas, la grande salle réunit tout le monde. Aux étages, trois appartements indépendants laissent à chaque famille son espace, sa cuisine et sa salle d’eau.</p>
     </div>
-    <div class="coupe" data-apparait>
-      <div class="coupe__toit" aria-hidden="true"></div>
-      <div class="etage"><span class="etage__niveau">2e étage</span><a class="etage__piece etage__piece--large" href="grand-t3.html"><img src="images/grand/salon.jpg" alt="Le grand T3" loading="lazy" decoding="async"><span class="etage__nom"><b>Le grand T3</b><small>pour 6 personnes</small></span><span class="etage__voir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-      <div class="etage"><span class="etage__niveau">1er étage</span><a class="etage__piece " href="appartement-t2.html"><img src="images/t2/salon.jpg" alt="Le T2" loading="lazy" decoding="async"><span class="etage__nom"><b>Le T2</b><small>pour 4 personnes</small></span><span class="etage__voir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="etage__piece " href="appartement-t3.html"><img src="images/t3/sejour.jpg" alt="Le T3" loading="lazy" decoding="async"><span class="etage__nom"><b>Le T3</b><small>pour 5 personnes</small></span><span class="etage__voir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-      <div class="etage etage--bas"><span class="etage__niveau">Rez-de-chaussée</span><a class="etage__piece etage__piece--large" href="la-grande-salle.html"><img src="images/maison/salle.jpg" alt="La grande salle" loading="lazy" decoding="async"><span class="etage__nom"><b>La grande salle</b><small>pour tout le groupe</small></span><span class="etage__voir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+    <div class="portes portes--quatre apparait apparait--2"><a class="porte" href="la-grande-salle.html"><img src="images/maison/salle.jpg" alt="La grande salle et sa cheminée" loading="lazy"><span class="porte__num">01</span><span class="porte__verbe">Se retrouver</span><div class="porte__bas"><h3>La grande salle</h3><p class="porte__detail">Rez-de-chaussée · pour tout le groupe</p><span class="bouton">Visiter</span></div></a><a class="porte" href="appartement-t2.html"><img src="images/t2/salon.jpg" alt="Le salon du T2" loading="lazy"><span class="porte__num">02</span><span class="porte__verbe">À quatre</span><div class="porte__bas"><h3>Le T2</h3><p class="porte__detail">1er étage · pour 4 personnes</p><span class="bouton">Visiter</span></div></a><a class="porte" href="appartement-t3.html"><img src="images/t3/sejour.jpg" alt="Le séjour du T3" loading="lazy"><span class="porte__num">03</span><span class="porte__verbe">À cinq</span><div class="porte__bas"><h3>Le T3</h3><p class="porte__detail">1er étage · pour 5 personnes</p><span class="bouton">Visiter</span></div></a><a class="porte" href="grand-t3.html"><img src="images/grand/salon.jpg" alt="Le séjour du grand T3" loading="lazy"><span class="porte__num">04</span><span class="porte__verbe">À six</span><div class="porte__bas"><h3>Le grand T3</h3><p class="porte__detail">2e étage · pour 6 personnes</p><span class="bouton">Visiter</span></div></a></div>
+  </div>
+</section>
+
+<section class="section section--lin-fonce" id="avis">
+  <div class="tete-section tete-section--centre apparait">
+    <p class="sur-titre">Ils sont venus</p>
+    <h2>9,5 sur 10, <em>ce qu’ils en disent</em></h2>
+  </div>
+  <div class="notes apparait">
+    <a class="note" href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener"><span class="note__chiffre">9,5/10</span><span class="note__detail"><strong>Clévacances</strong>4 avis</span></a>
+    <span class="note"><span class="note__chiffre">9,8/10</span><span class="note__detail"><strong>Confort</strong>Clévacances</span></span>
+    <span class="note"><span class="note__chiffre">9,5/10</span><span class="note__detail"><strong>Accueil</strong>Clévacances</span></span>
+    <span class="note"><span class="note__chiffre">3 clés</span><span class="note__detail"><strong>Label</strong>Clévacances</span></span>
+  </div>
+  <div class="defile apparait apparait--2"><div class="defile__piste"><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Qualité des logements, très belles décorations, la qualité de la literie et la magnifique cheminée.</blockquote><footer><strong>Un groupe</strong><span>janvier 2020</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Brigitte et Jean-Pierre ont rénové avec goût cet ancien hôtel-restaurant : une ambiance très agréable.</blockquote><footer><strong>Un groupe de 12</strong><span>fin 2025, traduit</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Impeccable, séjour de grande qualité.</blockquote><footer><strong>Un séjour de 2 nuits</strong><span>octobre 2022</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>La cuisine est très bien équipée, du bois nous attendait pour la cheminée, la salle commune est très grande.</blockquote><footer><strong>Un groupe de 12</strong><span>fin 2025, traduit</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Beauté des lieux et accueil.</blockquote><footer><strong>Un séjour de 2 nuits</strong><span>octobre 2022</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Séjour de grande qualité. Les promesses sont au rendez-vous avec en prime un accueil agréable.</blockquote><footer><strong>Un groupe</strong><span>janvier 2020</span></footer></article><article class="carte-avis"><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><blockquote>Chaque appartement est décoré avec goût, avec beaucoup d’attentions.</blockquote><footer><strong>Un groupe de 12</strong><span>fin 2025, traduit</span></footer></article></div></div>
+  <div class="envelop"><p class="note-avis">Extraits d’avis publiés sur Clévacances, relevés le 26 novembre 2026 ; ceux de fin 2025 sont traduits de l’anglais. Tous les avis sont consultables sur <a href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener">la fiche Clévacances</a>.</p></div>
+</section>
+
+<section class="section section--lin-fonce" id="la-maison">
+  <div class="envelop split">
+    <div class="apparait">
+      <p class="sur-titre">La maison</p>
+      <h2>Charme d’antan, <em>confort moderne</em></h2>
+      <p class="chapeau">Une maison de village entièrement rénovée : la pierre, le bois, des meubles anciens et une literie de qualité.</p>
+      <ul class="liste-fine">
+        <li>Les lits faits à votre arrivée, le Wi-Fi gratuit.</li>
+        <li>Raclette, fondue, plancha et crêpes party : les appareils sont prêtés.</li>
+        <li>Une cour fermée avec salons de jardin et barbecue.</li>
+        <li>Deux lits bébé et deux chaises hautes, sur demande.</li>
+      </ul>
+      <ul class="citations">
+        <li><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><q>La cuisine est très bien équipée, du bois nous attendait pour la cheminée, la salle commune est très grande.</q><cite>Un groupe de 12 fin 2025, sur Clévacances (traduit de l’anglais)</cite></li>
+      </ul>
+    </div>
+    <div class="histoire-photos apparait apparait--2">
+      <div class="superposees">
+        <div class="superposees__grande photo-cadre"><img src="images/maison/facade.jpg" alt="La maison de pierre et ses volets de bois" loading="lazy"></div>
+        <div class="superposees__petite photo-cadre"><img src="images/maison/cheminee.jpg" alt="La cheminée de la grande salle" loading="lazy"></div>
+      </div>
+      <div class="quinconce">
+        <div class="quinconce__photo photo-cadre"><img src="images/t3/lavabo.jpg" alt="Un lavabo de pierre" loading="lazy"></div>
+        <div class="quinconce__photo photo-cadre"><img src="images/grand/buffet.jpg" alt="Un buffet ancien et une porte vitrée" loading="lazy"></div>
+        <div class="quinconce__photo photo-cadre"><img src="images/t2/skis.jpg" alt="Les skis anciens du T2" loading="lazy"></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="bloc bloc--pierre" id="compris">
-  <div class="cadre compris">
-    <h2 data-apparait>Compris <em>dans votre séjour</em></h2>
-    <ul class="compris__liste" data-apparait><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 14h18M3 18v2M21 18v2M7 9V6h10v3"/></svg><span><b>Lits faits</b>à votre arrivée</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-6.5 0-3.6-2.6-5.6-4-8.5-.6 2-1.6 3-3 3.5.3-2.7-.7-5.6-3-7.5.2 3.4-4 6.4-4 12.5C5 19.3 8 22 12 22z"/></svg><span><b>La cheminée</b>dans la grande salle</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0M12 19.5h.01"/></svg><span><b>Wi-Fi gratuit</b>dans toute la maison</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V9l13-5 5 5v8z"/><path d="M3 9h18M8 13h.01M14 14h.01M17 12h.01"/></svg><span><b>Raclette et fondue</b>appareils prêtés</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16a8 8 0 0 1-16 0z"/><path d="M8 17l-2 5M16 17l2 5M12 17v5"/></svg><span><b>La cour fermée</b>salons de jardin, barbecue</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M10 8h.01M14 8h.01M7 21c0-3 2.2-5 5-5s5 2 5 5"/></svg><span><b>Matériel bébé</b>sur demande</span></li></ul>
-  </div>
-</section>
-
-<section class="bloc" id="soirees">
-  <div class="cadre collage">
-    <div class="collage__texte" data-apparait>
-      <p class="etiquette">Les soirées à Lou Cabanat</p>
-      <h2>Une raclette, un jeu, <em>un feu qui crépite</em></h2>
-      <p>La grande salle est faite pour les retrouvailles : la table pour tout le groupe, la cheminée et, à côté, une cuisine équipée pour les grands repas. Appareils à raclette, à fondue, plancha et crêpes party vous sont prêtés.</p>
-      <a class="bouton bouton--plein" href="contact.html" data-obt-reserve><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Voir les dates libres</span></a>
-    </div>
-    <div class="collage__photos" data-apparait><figure class="collage__photo collage__photo--grand"><img src="images/maison/cheminee.jpg" alt="Un feu qui crépite" loading="lazy" decoding="async"><figcaption>Un feu qui crépite</figcaption></figure><figure class="collage__photo collage__photo--petit"><img src="images/maison/cuisine.jpg" alt="La cuisine des grands groupes" loading="lazy" decoding="async"><figcaption>La cuisine des grands groupes</figcaption></figure><figure class="collage__photo collage__photo--petit"><img src="images/maison/salle.jpg" alt="Tous à la même table" loading="lazy" decoding="async"><figcaption>Tous à la même table</figcaption></figure><figure class="collage__photo collage__photo--petit"><img src="images/grand/detente-2.jpg" alt="Chacun son coin, à l’étage" loading="lazy" decoding="async"><figcaption>Chacun son coin, à l’étage</figcaption></figure></div>
-  </div>
-</section>
-
-<section class="bloc bloc--lin" id="hotes">
-  <div class="cadre hotes">
-    <figure class="hotes__photo" data-apparait><img src="images/maison/bienvenue-portrait.jpg" alt="Le mot d’accueil de Brigitte et Jean-Pierre, au mur de la maison" loading="lazy" decoding="async"></figure>
-    <div class="hotes__texte" data-apparait>
-      <p class="etiquette">Vos hôtes</p>
-      <h2>Brigitte <em>et</em> Jean-Pierre</h2>
-      <p class="hotes__phrase">Ils sont là pour votre arrivée et pour votre départ. Ils vous accueillent aussi en anglais ou en espagnol.</p>
-      <div class="hotes__avis"><blockquote class="citation"><span class="citation__etoiles" aria-hidden="true">★★★★★</span><p>« Qualité des logements, très belles décorations, la qualité de la literie et la magnifique cheminée. »</p><cite>Un groupe, en janvier 2020, sur Clévacances</cite></blockquote><blockquote class="citation"><span class="citation__etoiles" aria-hidden="true">★★★★★</span><p>« Chaque appartement est décoré avec goût, avec beaucoup d’attentions. La salle commune est très grande et du bois nous attendait pour la cheminée. »</p><cite>Un groupe de 12, fin 2025 (traduit de l’anglais), sur Clévacances</cite></blockquote><blockquote class="citation"><span class="citation__etoiles" aria-hidden="true">★★★★★</span><p>« Beauté des lieux et accueil. Impeccable, séjour de grande qualité. »</p><cite>Octobre 2022, sur Clévacances</cite></blockquote></div>
-      <p class="hotes__note">Extraits d’avis publiés sur Clévacances, relevés le 26 novembre 2026. La maison y a une note de 9,5 sur 10 sur 4 avis.</p>
+<section class="section" id="groupe">
+  <div class="envelop">
+    <div class="encart encart--trois apparait">
+      <div class="encart__photo"><img src="images/maison/salle.jpg" alt="La grande table de la salle commune" loading="lazy" data-agrandir><img src="images/maison/cuisine.jpg" alt="La cuisine des grands repas" loading="lazy" data-agrandir></div>
+      <div class="encart__texte">
+        <p class="sur-titre">Pour les grands groupes</p>
+        <div class="encart__chiffre">15</div>
+        <h3>personnes <em>sous le même toit</em></h3>
+        <p>Familles nombreuses, amis, plusieurs générations : 5 chambres, 3 salles d’eau et une grande salle pour les repas de tout le monde.</p>
+        <a class="bouton" href="contact.html" data-obt-reserve>Voir les dates libres</a>
+      </div>
+      <div class="encart__photo encart__photo--une"><img src="images/grand/salon.jpg" alt="Le grand séjour du deuxième étage" loading="lazy" data-agrandir></div>
     </div>
   </div>
 </section>
 
-<section class="bloc" id="images">
-  <div class="cadre ruban__entete">
-    <div><p class="etiquette">En images</p><h2>La maison <em>en photos</em></h2></div>
-    <div class="ruban__fleches"><button class="ruban__prec" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="ruban__suiv" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<section class="section section--lin-fonce section--compacte" id="hotes">
+  <div class="envelop hotes hotes--compact hotes--video">
+    <div class="video-verticale apparait"><img src="images/maison/bienvenue-portrait.jpg" alt="Le mot d’accueil de Brigitte et Jean-Pierre, au mur de la maison" loading="lazy"></div>
+    <div class="apparait apparait--2">
+      <p class="sur-titre">Vos hôtes</p>
+      <div class="hotes__titre"><h2>Brigitte <em>et</em> Jean-Pierre</h2></div>
+      <p class="chapeau">Ils sont là pour votre arrivée et pour votre départ. Ils vous accueillent aussi en anglais ou en espagnol.</p>
+      <ul class="citations">
+        <li><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><q>Brigitte et Jean-Pierre ont rénové avec goût cet ancien hôtel-restaurant : une ambiance très agréable.</q><cite>Un groupe de 12 fin 2025, sur Clévacances (traduit de l’anglais)</cite></li>
+        <li><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><q>Séjour de grande qualité. Les promesses sont au rendez-vous avec en prime un accueil agréable.</q><cite>Un groupe en janvier 2020, sur Clévacances</cite></li>
+        <li><span class="etoiles" role="img" aria-label="Avis très positif">★★★★★</span><q>Beauté des lieux et accueil.</q><cite>Un séjour d’octobre 2022, sur Clévacances</cite></li>
+      </ul>
+    </div>
   </div>
-  <div class="ruban" data-apparait><button class="ruban__photo" data-galerie="images/maison/salle.jpg" data-legende="La grande salle" aria-label="Agrandir : La grande salle"><img src="images/maison/salle.jpg" alt="La grande salle" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/grand/salon.jpg" data-legende="Le séjour du grand T3" aria-label="Agrandir : Le séjour du grand T3"><img src="images/grand/salon.jpg" alt="Le séjour du grand T3" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/t2/chambre.jpg" data-legende="La chambre du T2" aria-label="Agrandir : La chambre du T2"><img src="images/t2/chambre.jpg" alt="La chambre du T2" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/maison/cheminee.jpg" data-legende="La cheminée" aria-label="Agrandir : La cheminée"><img src="images/maison/cheminee.jpg" alt="La cheminée" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/t3/cheminee.jpg" data-legende="Le coin séjour du T3" aria-label="Agrandir : Le coin séjour du T3"><img src="images/t3/cheminee.jpg" alt="Le coin séjour du T3" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/grand/chambre-2.jpg" data-legende="Une chambre du grand T3" aria-label="Agrandir : Une chambre du grand T3"><img src="images/grand/chambre-2.jpg" alt="Une chambre du grand T3" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/t2/douche.jpg" data-legende="La douche hydromassante du T2" aria-label="Agrandir : La douche hydromassante du T2"><img src="images/t2/douche.jpg" alt="La douche hydromassante du T2" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/grand/cuisine-2.jpg" data-legende="La cuisine du grand T3" aria-label="Agrandir : La cuisine du grand T3"><img src="images/grand/cuisine-2.jpg" alt="La cuisine du grand T3" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/t3/baignoire.jpg" data-legende="La salle de bain du T3" aria-label="Agrandir : La salle de bain du T3"><img src="images/t3/baignoire.jpg" alt="La salle de bain du T3" loading="lazy" decoding="async"></button><button class="ruban__photo" data-galerie="images/maison/facade.jpg" data-legende="La maison de pierre" aria-label="Agrandir : La maison de pierre"><img src="images/maison/facade.jpg" alt="La maison de pierre" loading="lazy" decoding="async"></button></div>
+  <div class="envelop"><p class="note-avis">Extraits d’avis publiés sur Clévacances, relevés le 26 novembre 2026 ; ceux de fin 2025 sont traduits de l’anglais. Tous les avis sont consultables sur <a href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener">la fiche Clévacances</a>.</p></div>
 </section>
 
-<section class="bloc bloc--pierre" id="alentours">
-  <div class="cadre">
-    <h2 class="titre-centre" data-apparait>Les activités <em>à voir</em></h2>
-    <div class="tuiles"><article class="tuile tuile--texte" data-apparait><span class="tuile__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 20 7-12 4 6 2-3 5 9z"/><path d="m8.2 11 1.8 1.2 1.6-1.4"/></svg></span><div class="tuile__texte"><h3>Le ski à Ax 3 Domaines</h3><p>Le télécabine part à 8 km de la maison</p></div></article><article class="tuile " data-apparait><img src="images/region/ax.jpg" alt="Ax-les-Thermes" loading="lazy" decoding="async"><div class="tuile__texte"><h3>Ax-les-Thermes</h3><p>Ses thermes, à 9 minutes</p></div></article><article class="tuile " data-apparait><img src="images/region/lacs.jpg" alt="Les lacs de montagne" loading="lazy" decoding="async"><div class="tuile__texte"><h3>Les lacs de montagne</h3><p>Réserve d’Orlu et étangs</p></div></article><article class="tuile tuile--texte tuile--sapin" data-apparait><span class="tuile__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><path d="M6 7h2M16 7h2M6 11h1.5M16.5 11H18"/></svg></span><div class="tuile__texte"><h3>Les chevaux de Mérens</h3><p>La race noire née au village</p></div></article><article class="tuile tuile--large" data-apparait><img src="images/region/randonnee.jpg" alt="Le GR10" loading="lazy" decoding="async"><div class="tuile__texte"><h3>Le GR10</h3><p>Il passe à Mérens-les-Vals</p></div></article><article class="tuile " data-apparait><img src="images/region/andorre.jpg" alt="L’Andorre" loading="lazy" decoding="async"><div class="tuile__texte"><h3>L’Andorre</h3><p>Pas de la Case, à 24 minutes</p></div></article><article class="tuile " data-apparait><img src="images/region/foix.jpg" alt="Le château de Foix" loading="lazy" decoding="async"><div class="tuile__texte"><h3>Le château de Foix</h3><p>À 51 minutes en voiture</p></div></article></div>
+<section class="section" id="images">
+  <div class="envelop">
+    <div class="tete-section apparait">
+      <p class="sur-titre">En images</p>
+      <h2>La maison <em>pièce par pièce</em></h2>
+    </div>
+    <div class="mosaique mosaique--longue apparait apparait--2"><figure><img src="images/maison/salle.jpg" alt="La grande salle" loading="lazy" data-agrandir><figcaption>La grande salle</figcaption></figure><figure><img src="images/grand/salon.jpg" alt="Le grand T3" loading="lazy" data-agrandir><figcaption>Le grand T3</figcaption></figure><figure><img src="images/maison/cheminee.jpg" alt="La cheminée" loading="lazy" data-agrandir><figcaption>La cheminée</figcaption></figure><figure><img src="images/t2/chambre.jpg" alt="Une chambre du T2" loading="lazy" data-agrandir><figcaption>Une chambre du T2</figcaption></figure><figure><img src="images/t3/cheminee.jpg" alt="Le coin séjour du T3" loading="lazy" data-agrandir><figcaption>Le coin séjour du T3</figcaption></figure><figure><img src="images/grand/chambre-2.jpg" alt="Une chambre du grand T3" loading="lazy" data-agrandir><figcaption>Une chambre du grand T3</figcaption></figure><figure><img src="images/maison/facade.jpg" alt="La maison de pierre" loading="lazy" data-agrandir><figcaption>La maison de pierre</figcaption></figure><figure><img src="images/t2/douche.jpg" alt="La douche hydromassante" loading="lazy" data-agrandir><figcaption>La douche hydromassante</figcaption></figure><figure><img src="images/grand/cuisine-2.jpg" alt="La cuisine du grand T3" loading="lazy" data-agrandir><figcaption>La cuisine du grand T3</figcaption></figure><figure><img src="images/t3/baignoire.jpg" alt="La salle de bain du T3" loading="lazy" data-agrandir><figcaption>La salle de bain du T3</figcaption></figure></div>
   </div>
 </section>
 
-<section class="final" id="reserver">
-  <img src="images/region/montagne.jpg" alt="" loading="lazy" decoding="async">
-  <div class="final__texte">
-    <h2>Les dates libres et les prix sont en ligne</h2>
-    <p>Choisissez vos dates sur le planning : le prix de votre séjour s’affiche aussitôt.</p>
-    <div class="boutons"><a class="bouton bouton--clair" href="contact.html" data-obt-reserve><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Réserver en ligne</span></a><a class="bouton bouton--trait-clair" href="tel:+33679815485"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>06 79 81 54 85</span></a></div>
+
+<section class="dehors" id="alentours">
+  <div class="dehors__fond diaporama" data-diaporama>
+    <img class="est-visible" src="images/region/lacs.jpg" alt="Un étang de montagne de la réserve d’Orlu">
+    <img src="images/region/randonnee.jpg" alt="Les crêtes de la Haute Ariège">
+    <img src="images/region/ax.jpg" alt="Ax-les-Thermes dans sa vallée">
+    <img src="images/region/andorre.jpg" alt="Pas de la Case vu des crêtes">
+    <img src="images/region/foix.jpg" alt="Le château de Foix et ses trois tours">
+  </div>
+  <div class="envelop">
+    <div class="dehors__texte apparait">
+      <p class="sur-titre">Autour de Mérens</p>
+      <h2>Les activités <em>à voir</em></h2>
+      <ul class="activites-liste"><li><strong>Le ski à Ax 3 Domaines</strong><span>télécabine à 8 km</span></li><li><strong>Ax-les-Thermes</strong><span>à 9 minutes</span></li><li><strong>Le GR10</strong><span>il passe au village</span></li><li><strong>Les étangs de la réserve d’Orlu</strong><span>à pied, en été</span></li><li><strong>Les chevaux de Mérens</strong><span>la race née au village</span></li><li><strong>L’Andorre</strong><span>Pas de la Case, à 24 minutes</span></li><li><strong>Le château de Foix</strong><span>à 51 minutes</span></li></ul>
+    </div>
   </div>
 </section>
 
-<section class="bloc" id="questions">
-  <div class="cadre questions">
-    <div class="questions__titre"><p class="etiquette">Avant de réserver</p><h2>Vos <em>questions</em></h2><p>Une autre question ? Brigitte vous répond.</p><a class="bouton bouton--trait" href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg><span>Poser une question</span></a></div>
-    <div class="questions__liste"><details class="question"><summary>Combien de personnes pouvez-vous accueillir ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Jusqu’à 15 personnes, enfants compris : le T2 pour 4, le T3 pour 5 et le grand T3 pour 6, avec la grande salle commune au rez-de-chaussée. Hors vacances de février et de fin d’année, la maison peut aussi se louer pour 11 personnes.</p></details><details class="question"><summary>Comment réserver ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>En ligne, avec le bouton « Réserver » : le planning montre les dates libres et le prix de votre séjour s’affiche aussitôt. Pour une question, Brigitte vous répond au téléphone ou par la page contact.</p></details><details class="question"><summary>Peut-on venir pour un week-end ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Oui, en dehors des vacances de février, de Noël et du jour de l’an : week-ends et courts séjours sont possibles. Pendant les vacances, la maison se loue à la semaine.</p></details><details class="question"><summary>Les lits sont-ils faits ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Oui, les lits sont faits à votre arrivée. Deux lits bébé et deux chaises hautes sont à votre disposition : demandez-les en réservant.</p></details><details class="question"><summary>Où se gare-t-on ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Les parkings municipaux sont gratuits, dans l’impasse devant la maison ou à 5 minutes à pied. La cour fermée reste aux piétons et aux enfants.</p></details><details class="question"><summary>Les animaux sont-ils acceptés ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Non : la maison est non-fumeur et les animaux ne sont pas admis.</p></details><details class="question"><summary>Comment payer ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Espèces, chèque, virement et chèques vacances, papier ou ANCV Connect. Un dépôt de garantie est demandé.</p></details></div>
+<section class="section section--lin-fonce" id="questions">
+  <div class="envelop split questions">
+    <div class="apparait">
+      <p class="sur-titre">Avant de réserver</p>
+      <h2>Vos <em>questions</em></h2>
+      <p class="chapeau">Une autre question ? Brigitte vous répond.</p>
+      <a class="bouton bouton--ligne" href="contact.html">Poser une question</a>
+    </div>
+    <div class="questions__liste apparait apparait--2"><details><summary>Combien de personnes pouvez-vous accueillir ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Jusqu’à 15 personnes, enfants compris : le T2 pour 4, le T3 pour 5 et le grand T3 pour 6, avec la grande salle commune au rez-de-chaussée. Hors vacances de février et de fin d’année, la maison peut aussi se louer pour 11 personnes.</p></details><details><summary>Comment réserver ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>En ligne, avec le bouton « Réserver » : le planning montre les dates libres et le prix de votre séjour s’affiche aussitôt. Pour une question, Brigitte vous répond au téléphone ou par la page contact.</p></details><details><summary>Peut-on venir pour un week-end ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Oui, en dehors des vacances de février, de Noël et du jour de l’an : week-ends et courts séjours sont possibles. Pendant les vacances, la maison se loue à la semaine.</p></details><details><summary>Les lits sont-ils faits ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Oui, les lits sont faits à votre arrivée. Deux lits bébé et deux chaises hautes sont à votre disposition : demandez-les en réservant.</p></details><details><summary>Où se gare-t-on ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Les parkings municipaux sont gratuits, dans l’impasse devant la maison ou à 5 minutes à pied. La cour fermée reste aux piétons et aux enfants.</p></details><details><summary>Les animaux sont-ils acceptés ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Non : la maison est non-fumeur et les animaux ne sont pas admis.</p></details><details><summary>Comment payer ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Espèces, chèque, virement et chèques vacances, papier ou ANCV Connect. Un dépôt de garantie est demandé.</p></details></div>
+  </div>
+</section>
+
+<section class="bandeau" id="appel">
+  <div class="bandeau__photo"><img src="images/region/montagne.jpg" alt="" loading="lazy"></div>
+  <div class="bandeau__contenu">
+    <h2>Vos dates, <em>en un clic</em></h2>
+    <p>Les dates libres et les prix sont en ligne : choisissez vos dates sur le planning, le prix de votre séjour s’affiche aussitôt.</p>
+    <div class="boutons boutons--centre"><a class="bouton" href="contact.html" data-obt-reserve>Réserver en ligne</a><a class="bouton bouton--clair" href="tel:+33679815485">06 79 81 54 85</a></div>
   </div>
 </section>
 </main>
 <footer class="pied">
-  <div class="cadre pied__grille">
-    <div class="pied__marque">
-      <img src="images/logo-couleur.png" alt="Lou Cabanat" width="640" height="640">
-      <p><b>Lou Cabanat</b>Gîte de groupe pour 15 personnes, au cœur de la Haute Ariège.</p>
+  <div class="envelop">
+    <div class="pied__haut">
+      <div>
+        <span class="marque marque--pied"><img src="images/logo-blanc.png" alt="Lou Cabanat" width="640" height="640"><span>Lou Cabanat<small>Mérens-les-Vals</small></span></span>
+        <p class="pied__accroche">Tous sous le même toit, chacun chez soi.</p>
+      </div>
+      <div>
+        <h3>La maison</h3>
+        <ul><li><a href="la-grande-salle.html">La grande salle</a></li><li><a href="appartement-t2.html">Le T2</a></li><li><a href="appartement-t3.html">Le T3</a></li><li><a href="grand-t3.html">Le grand T3</a></li></ul>
+      </div>
+      <div>
+        <h3>Nous joindre</h3>
+        <ul>
+          <li><a href="tel:+33679815485">06 79 81 54 85</a></li>
+          <li><a href="contact.html">Poser une question</a></li>
+          <li><a href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener">La maison sur Clévacances</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Venir</h3>
+        <ul>
+          <li>Mérens-les-Vals, 09110 Ariège</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=42.6574792,1.8360368" target="_blank" rel="noopener">Itinéraire</a></li>
+        </ul>
+      </div>
     </div>
-    <div><h2>La maison</h2><a href="la-grande-salle.html">La grande salle</a><a href="appartement-t2.html">Le T2</a><a href="appartement-t3.html">Le T3</a><a href="grand-t3.html">Le grand T3</a></div>
-    <div><h2>Infos</h2><a href="index.html#alentours">Autour de Mérens</a><a href="contact.html">Contact et questions</a><a href="mentions-legales.html">Mentions légales</a></div>
-    <div><h2>Joindre Brigitte</h2><a class="pied__tel" href="tel:+33679815485">06 79 81 54 85</a><span>Mérens-les-Vals, 09110 Ariège</span><a href="https://www.clevacances.com/fr/hebergement/31581-lou-cabanat" target="_blank" rel="noopener">La maison sur Clévacances</a></div>
+    <div class="pied__bas">
+      <span>© <span data-annee>2026</span> Lou Cabanat · <a href="mentions-legales.html">Mentions légales</a></span>
+      <span>Site réalisé par <a href="https://obt-agency.fr" target="_blank" rel="noopener">OBT Agency</a></span>
+    </div>
   </div>
-  <div class="cadre pied__bas"><span>© 2026 Lou Cabanat</span><span>Site réalisé par OBT Agency</span></div>
 </footer>
 <nav class="barre-appel" aria-label="Contact rapide">
   <a href="tel:+33679815485"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Appeler</a>
   <a class="barre-appel__resa" href="contact.html" data-obt-reserve><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Réserver</a>
 </nav>
-<script src="js/maison.js"></script>
+<script src="js/entree.js"></script>
+<script src="js/main.js"></script>
+<script src="js/mobile.js"></script>
 <div data-obt-booking data-obt-key="demo-loucabanat" data-obt-api="https://demo-loucabanat.obt.invalid" data-obt-form-key="demo" data-obt-form-endpoint="https://demo-loucabanat.obt.invalid/envoi" data-obt-subject="Demande de réservation à Lou Cabanat"></div>
 <script src="js/obt-demo.js"></script>
 <script src="https://obt-gestion.com/blocks/obt-booking.js" defer></script>

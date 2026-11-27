@@ -1,0 +1,95 @@
+/* Lou Cabanat : habillage du gabarit livré du Domaine des Chabriers (style.css et mobile.css, repris tels quels).
+   Couleurs prises dans la maison : le vert des sapins de la Haute Ariège, le bois blond des plafonds,
+   la pierre des murs, le lin des enduits. Ajouts propres à Lou Cabanat en fin de fichier. */
+:root {
+  --aubergine: #2E4A3E;
+  --aubergine-nuit: #1C2E26;
+  --abricot: #C27A3E;
+  --abricot-vif: #D99257;
+  --mauve: #9C9184;
+  --mauve-clair: #DCD3C6;
+  --lin: #F6F0E7;
+  --lin-fonce: #EBE0D0;
+  --blanc: #FFFCF7;
+  --encre: #2A231E;
+  --texte: #4A4038;
+  --ombre: 0 18px 50px rgba(28, 46, 38, .16);
+  --ombre-douce: 0 8px 24px rgba(28, 46, 38, .09);
+  --obt-accent: #C27A3E; --obt-accent-text: #fff; --obt-bg: #F6F0E7; --obt-text: #2A231E; --obt-line: rgba(42, 35, 30, .14); --obt-radius: 14px;
+}
+
+/* Le logo : le dessin rond et le nom, en clair sur la photo, en couleur une fois l'en-tête plein */
+.entete__logo { width: auto; }
+.marque { display: flex; align-items: center; gap: 10px; font-family: var(--f-titre); font-size: 25px; line-height: 1; color: #fff; white-space: nowrap; }
+.marque img { width: 44px; height: 44px; flex: none; }
+.marque small { display: block; font-family: var(--f-texte); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; margin-top: 4px; }
+.marque.logo-fonce { color: var(--encre); }
+.entete__logo .marque.logo-fonce { position: absolute; inset: 0; }
+.entete__tel { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: #fff; flex: none; transition: color .3s; }
+.entete__tel svg { width: 18px; height: 18px; }
+.entete.est-defile .entete__tel, .entete.est-plein .entete__tel { color: var(--encre); }
+.marque--pied { color: #fff; }
+
+/* Écran d'entrée : la plus belle photo et le logo, partis seuls au bout de 2 secondes */
+.entree { position: fixed; inset: 0; z-index: 300; background: var(--aubergine-nuit); display: grid; place-items: center; transition: opacity .8s ease, visibility .8s; }
+.entree__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.55); }
+.entree__logo { position: relative; width: min(480px, 74vw); }
+.entree.est-partie { opacity: 0; visibility: hidden; }
+
+/* Le héros de l'accueil en fondu de trois pièces */
+.heros__photo.diaporama img { animation: none; transform: none; }
+
+/* Quatre portes au lieu de trois : la grande salle et les trois appartements */
+.portes--quatre { height: min(72vh, 620px); }
+.porte__detail { color: rgba(255, 255, 255, .88); font-size: 15px; margin: -6px 0 14px; }
+
+/* Les pièces d'un appartement : quatre cartes */
+.chambres--quatre { grid-template-columns: repeat(4, 1fr); }
+.plan__blocs--trois { grid-template-columns: repeat(3, 1fr); }
+
+/* La photo verticale des hôtes à la place de la vidéo */
+.video-verticale img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Les activités, sur le diaporama de la région */
+.activites-liste { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.activites-liste li { background: rgba(255, 252, 247, .14); border: 1px solid rgba(255, 255, 255, .35); backdrop-filter: blur(6px); border-radius: 999px; padding: 10px 18px; font-size: 15px; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
+.activites-liste strong { font-weight: 600; margin-right: 6px; }
+.activites-liste span { opacity: .9; }
+
+/* Les questions fréquentes en accordéon */
+.questions { align-items: start; }
+.questions__liste details { background: var(--blanc); border-radius: var(--rayon-petit); box-shadow: var(--ombre-douce); margin-bottom: 12px; }
+.questions__liste summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 22px; font-family: var(--f-titre); font-size: 22px; color: var(--encre); }
+.questions__liste summary::-webkit-details-marker { display: none; }
+.questions__liste summary svg { width: 22px; height: 22px; flex: none; color: var(--abricot); transition: transform .3s; }
+.questions__liste details[open] summary svg { transform: rotate(180deg); }
+.questions__liste details p { padding: 0 22px 20px; margin: 0; }
+.boutons--centre { justify-content: center; }
+
+/* Le formulaire des questions */
+.formulaire__aide { color: var(--texte); font-size: 15px; }
+.champ--large { grid-column: 1 / -1; }
+.acces { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.acces strong { color: var(--encre); font-weight: 600; }
+
+/* Barre d'appel sur téléphone */
+.barre-appel { display: none; }
+@media (max-width: 767px) {
+  body { padding-bottom: 64px; }
+  .entete__tel span { display: none; }
+  .marque { font-size: 21px; }
+  .marque img { width: 38px; height: 38px; }
+  .portes--quatre { height: auto; }
+  .chambres--quatre, .plan__blocs--trois { grid-template-columns: 1fr 1fr; }
+  .barre-appel { display: grid; grid-template-columns: 1fr 1fr; position: fixed; inset: auto 0 0; z-index: 150; background: var(--blanc); box-shadow: 0 -8px 24px -12px rgba(28, 46, 38, .4); }
+  .barre-appel a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 18px 10px; font-weight: 600; text-decoration: none; color: var(--encre); }
+  .barre-appel svg { width: 18px; height: 18px; }
+  .barre-appel__resa { background: var(--abricot); color: #fff !important; }
+}
+@media (max-width: 1080px) and (min-width: 768px) {
+  .chambres--quatre { grid-template-columns: repeat(2, 1fr); }
+}
+.entete__logo { text-decoration: none; }
+.menu a { white-space: nowrap; }
+@media (max-width: 1240px) { .entete__tel span { display: none; } }
+@media (max-width: 767px) { .entete__tel { display: none; } }
