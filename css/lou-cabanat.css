@@ -93,3 +93,7 @@
 .menu a { white-space: nowrap; }
 @media (max-width: 1240px) { .entete__tel span { display: none; } }
 @media (max-width: 767px) { .entete__tel { display: none; } }
+@media (max-width: 767px) {
+  .heros--court .boutons { flex-direction: column; align-items: stretch; width: 100%; max-width: 360px; margin-inline: auto; }
+  .heros--court .boutons .bouton { justify-content: center; white-space: normal; text-align: center; }
+}
