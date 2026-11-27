@@ -5,7 +5,8 @@
  * place, dans le navigateur, pour une adresse factice (DEMO_API). Rien n'est lu dans l'application et rien
  * n'y est écrit ; la demande finale n'est envoyée nulle part.
  *
- * Prix : la maison se loue entière, au même prix quel que soit le nombre de voyageurs. Trois prix de semaine
+ * Prix : la fiche Clévacances ne propose qu'une location, les trois appartements et la salle commune ensemble,
+ * au même prix quel que soit le nombre de voyageurs (location des appartements un par un : question pour Brigitte). Trois prix de semaine
  * relevés le 26/11/2026 dans le calendrier Clévacances (_recherche/textes/prix-releves.txt) :
  *  - semaine: 200000  (du 12 au 19/12/2026) : le reste de l'année ;
  *  - semaine: 229000  (du 2 au 9/01/2027)   : janvier, mars et l'été (l'été n'est pas encore ouvert chez Clévacances) ;
@@ -42,8 +43,8 @@
 
   var IMG = "images/";
   var LOGEMENTS = [
-    { id: "maison", name: "Lou Cabanat, la maison entière", kind: "gite", capacity: 15, minNights: 2, contains: [], image: IMG + "maison/salle.jpg",
-      note: "320 m² pour 15 personnes : la grande salle avec cheminée et trois appartements (T2, T3 et grand T3)" },
+    { id: "maison", name: "Lou Cabanat, les trois appartements", kind: "gite", capacity: 15, minNights: 2, contains: [], image: IMG + "maison/salle.jpg",
+      note: "Le T2 (4 personnes), le T3 (5) et le grand T3 (6), avec la salle commune et sa cheminée au rez-de-chaussée" },
   ];
 
   // Dates prises : un exemple (le calendrier Clévacances le remplacera à la mise en service)
@@ -63,11 +64,11 @@
   });
 
   var CONDITIONS = [
-    { id: "accueil", title: "Arrivée et départ", body: "Brigitte et Jean-Pierre vous accueillent à l’arrivée et au départ. Pendant les vacances de février et de fin d’année, la maison se loue à la semaine." },
+    { id: "accueil", title: "Arrivée et départ", body: "Brigitte et Jean-Pierre vous accueillent à l’arrivée et au départ. Pendant les vacances de février et de fin d’année, la location se fait à la semaine." },
     { id: "linge", title: "Linge et prêts", body: "Lits faits à l’arrivée. Appareils à raclette, fondue, plancha et crêpes prêtés gratuitement." },
     { id: "caution", title: "Dépôt de garantie", body: "800 €, demandé à l’arrivée. Paiement en espèces, chèque, virement ou chèques vacances (papier et ANCV Connect)." },
     { id: "taxe", title: "Taxe de séjour", body: "En plus du séjour : la taxe de séjour de la commune, par personne majeure et par nuit." },
-    { id: "regles", title: "Maison non-fumeur", body: "Les animaux ne sont pas admis." },
+    { id: "regles", title: "Appartements non-fumeurs", body: "Les animaux ne sont pas admis." },
   ];
   var QUESTIONS = [
     { id: "heure", label: "À quelle heure pensez-vous arriver ?" },
