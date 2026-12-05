@@ -1,0 +1,14 @@
+Polices embarquees dans ce site, telechargees depuis Google Fonts le
+21 octobre 2026 et hebergees ici pour ne plus exposer l'adresse IP des
+visiteurs a Google.
+
+  Caveat Brush  SIL Open Font License 1.1
+                https://fonts.google.com/specimen/Caveat+Brush/license
+  Jost          SIL Open Font License 1.1
+                https://fonts.google.com/specimen/Jost/license
+  Open Sans     Apache License 2.0
+                https://fonts.google.com/specimen/Open+Sans/license
+
+Ces deux licences autorisent l'hebergement, la redistribution et
+l'utilisation commerciale, a condition de conserver la mention de
+licence. C'est l'objet de ce fichier.
