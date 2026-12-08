@@ -1,0 +1,151 @@
+/* Lou Cabanat, V4 : habillage du gabarit du site livré de T'Nature (reset, tokens, style et polices copiés tels quels).
+   Trois couleurs prises dans la maison : l'ardoise des toits (#33434E), le bois miel des plafonds et de la cheminée
+   (#A9692B), le lin des murs (#F6F1E8). Titres en Newsreader, texte en Mulish. Chargée en dernier. */
+
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/polices/newsreader-regular.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/polices/newsreader-500.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/polices/newsreader-600.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url(../assets/polices/newsreader-italic.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/polices/mulish-regular.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/polices/mulish-600.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/polices/mulish-700.woff2) format('woff2')}
+
+:root{
+  /* l'ardoise (texte, pied), le miel (actions), le lin (fonds) et leurs nuances claires ou sombres */
+  --c-encre:#33434E;--c-encre-doux:#5C6870;--c-blanc:#FFFFFF;
+  --c-ivoire:#F6F1E8;--c-creme:#EFE6D8;--c-sable:#EFE6D8;--c-peche:#F2E4CF;--c-abricot:#E2C49E;--c-terre:#D9CCBA;
+  --c-rose-poudre:#F2E4CF;--c-rose:#C99257;--c-corail:#A9692B;--c-framboise:#8A5420;
+  --c-bois-rose:#8F5821;--c-bois-rose-sombre:#6F4417;--c-bois-rose-fond:#A9692B;--c-terre-texte:#6F4417;
+  --c-mauve:#E2E6E8;--c-ocre:#C9963F;
+  --bordure-douce:rgba(51,67,78,.14);
+  --degrade-logo:linear-gradient(100deg,#33434E 0%,#A9692B 55%,#E2C49E 100%);
+  --f-titre:'Newsreader',Georgia,serif;
+  --f-ui:'Mulish','Helvetica Neue',Arial,sans-serif;
+  --f-corps:'Mulish','Segoe UI',Helvetica,Arial,sans-serif;
+  --fs-h1:clamp(2.3rem,4.8vw,4.2rem);
+  --fs-h2:clamp(1.9rem,3.4vw,2.8rem);
+  --lh-titre:1.1;
+  --obt-title-font:'Newsreader',Georgia,serif;
+  --obt-accent:#A9692B;--obt-accent-text:#fff;--obt-bg:#F6F1E8;--obt-text:#33434E;
+  --h-logo:40px;
+}
+h1,h2,.hero__titre,.modale__titre{font-weight:500;letter-spacing:-.01em}
+
+/* le logo : deux sommets, une cabane et le nom */
+.logo__image{width:auto;height:var(--h-logo,40px)}
+.loader__logo .logo__image{height:clamp(52px,8vw,88px);filter:drop-shadow(0 2px 14px rgba(0,0,0,.4))}
+.pied__logo .logo__image{height:44px}
+.encadre-equipe__portrait--embleme{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--c-blanc);flex:none}
+.encadre-equipe__portrait--embleme svg{width:48px;height:48px}
+
+/* le téléphone dans l'en-tête */
+.entete__tel{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--f-ui);font-weight:700;font-size:.95rem;text-decoration:none;color:var(--c-encre);white-space:nowrap}
+.entete__tel svg{width:18px;height:18px;color:var(--c-bois-rose-fond)}
+.entete[data-etat="transparent"] .entete__tel,.entete[data-etat="transparent"] .entete__tel svg{color:#fff}
+@media (max-width:1100px){.entete__tel span{display:none}}
+
+/* le héros : le badge d'avis est un lien vers la fiche Clévacances */
+a.avis-badge{text-decoration:none;color:inherit}
+.btn--tel{display:inline-flex;align-items:center;gap:.5rem}
+.btn--tel svg{width:18px;height:18px}
+
+/* les avis, juste après la présentation de la maison : la note, puis un ruban qui défile */
+.avis-ruban{margin:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);display:grid;gap:1.25rem}
+.avis-ruban__tete{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;justify-content:center;text-align:center}
+.avis-ruban__tete p{margin:0;color:var(--c-encre-doux)}
+.avis-ruban__note{font-family:var(--f-titre);font-size:1.6rem;color:var(--c-encre)!important}
+.avis-ruban__note b{font-size:3rem;font-weight:500;color:var(--c-bois-rose-fond)}
+.avis-ruban__fenetre{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.avis-ruban__piste{display:flex;gap:18px;width:max-content;animation:avis-defile 70s linear infinite}
+.avis-ruban__fenetre:hover .avis-ruban__piste{animation-play-state:paused}
+@keyframes avis-defile{to{transform:translateX(calc(-50% - 9px))}}
+.avis-ruban__carte{width:340px;flex:none;background:var(--c-blanc);border-radius:var(--r-carte,16px);box-shadow:0 12px 30px -18px rgba(51,67,78,.35);padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.7rem}
+.avis-ruban__etoiles{color:var(--c-ocre);letter-spacing:3px;font-size:.9rem}
+.avis-ruban__carte blockquote{margin:0;font-family:var(--f-titre);font-style:italic;font-size:1.15rem;line-height:1.45;color:var(--c-encre)}
+.avis-ruban__qui{margin:auto 0 0;font-size:.85rem;color:var(--c-encre-doux)}
+.avis-ruban__qui b{color:var(--c-encre)}
+.avis-ruban__source{margin:0;text-align:center;font-size:.78rem;color:var(--c-encre-doux)}
+.avis-ruban__source a{color:inherit}
+@media (prefers-reduced-motion:reduce){.avis-ruban__piste{animation:none}.avis-ruban__fenetre{overflow-x:auto}}
+
+/* crédits des photos libres, sous les activités */
+.credits-activites{margin-top:1.5rem;text-align:center;font-size:.8rem;color:var(--c-encre-doux)}
+.credits-activites a{color:inherit}
+
+/* tous les équipements, par catégories */
+.equip-villa{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem}
+.equip-villa__cat h3{font-family:var(--f-titre);font-weight:500;font-size:1.25rem;margin-bottom:.5rem}
+.equip-villa__cat ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.equip-villa__cat li{display:flex;gap:.5rem;align-items:flex-start;font-size:.95rem}
+.equip-villa__cat svg{flex:none;width:18px;height:18px;margin-top:.15rem;color:var(--c-bois-rose-fond)}
+
+/* l'accès par les grandes villes, dans la carte « Nous trouver » */
+.acces-lou{list-style:none;padding:0;margin:.4rem 0 1rem;display:grid;gap:.35rem;font-size:.92rem;color:var(--c-encre-doux)}
+.acces-lou b{color:var(--c-encre)}
+
+/* questions fréquentes, après le formulaire */
+.faq-villa{max-width:860px;margin:clamp(2.5rem,6vw,4rem) auto 0}
+.faq-villa h2{text-align:center;margin-bottom:1.2rem}
+.faq-villa__q{background:var(--c-blanc);border:1px solid var(--bordure-douce);border-radius:var(--r-carte);margin-bottom:.75rem}
+.faq-villa__q summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem}
+.faq-villa__q summary::-webkit-details-marker{display:none}
+.faq-villa__q summary h3{font-family:var(--f-titre);font-weight:500;font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0}
+.faq-villa__pm{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c-peche);color:var(--c-bois-rose);display:grid;place-items:center;font-size:1.4rem;line-height:1}
+.faq-villa__pm::before{content:"+"}
+.faq-villa__q[open] .faq-villa__pm::before{content:"\2212"}
+.faq-villa__q p{margin:0;padding:0 1.25rem 1.1rem;color:var(--c-encre-doux)}
+
+/* la page des mentions */
+.page-mentions .entete{position:sticky;background:var(--c-ivoire);box-shadow:var(--ombre-header)}
+.mentions{padding-top:clamp(2rem,6vw,4rem)}
+.mentions__texte{max-width:var(--largeur-texte)}
+.mentions__texte h1{font-family:var(--f-titre);font-weight:500;font-size:var(--fs-h2);margin-bottom:1rem}
+.mentions__texte h2{font-family:var(--f-titre);font-weight:500;font-size:1.4rem;margin:1.6rem 0 .5rem}
+.mentions__texte ul{padding-left:1.2rem}
+
+/* la barre d'appel fixe sur téléphone */
+.barre-appel{display:none}
+@media (max-width:767px){
+  .barre-appel{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;z-index:90;left:10px;right:10px;bottom:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,.97);box-shadow:0 10px 30px rgba(51,67,78,.28)}
+  .barre-appel a{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border-radius:999px;font-family:var(--f-ui);font-weight:700;font-size:1rem;text-decoration:none;color:var(--c-encre);background:var(--c-sable)}
+  .barre-appel a.reserver{background:var(--c-bois-rose-fond);color:#fff}
+  .barre-appel svg{width:18px;height:18px}
+  .pied{padding-bottom:96px}
+  .avis-ruban__carte{width:280px}
+}
+
+/* les pastilles des cartes restent des pilules */
+.carte-chambre__puces{align-content:flex-start;align-items:flex-start}
+
+/* sur téléphone, le titre du héros se replie et les deux boutons s'empilent */
+@media (max-width:767px){
+  .hero__titre{font-size:clamp(1.8rem,7.6vw,2.3rem);max-width:100%;overflow-wrap:break-word}
+  .hero__titre br{display:none}
+  .hero__ctas{flex-wrap:wrap;justify-content:center;white-space:normal}
+  .hero__ctas .btn{width:100%;max-width:340px;justify-content:center;white-space:normal}
+}
+
+/* Louer : la maison entière en grand, sur toute la largeur, puis les trois appartements sur une ligne.
+   Le gabarit prévoyait une maison et cinq chambres (deux lignes de trois) ; ici une maison et trois appartements. */
+@media (min-width:1024px){
+  .chambres__grille > .chambres__cellule:first-child{grid-column:1 / -1}
+  .carte-chambre--phare{flex-direction:row}
+  .carte-chambre--phare .carte-chambre__media{flex:0 0 56%}
+  .carte-chambre--phare .carte-chambre__media .placeholder-img,.carte-chambre--phare .carte-chambre__media img{height:100%;aspect-ratio:auto}
+  .carte-chambre--phare .carte-chambre__corps{flex:1 1 auto;padding:clamp(1.8rem,3vw,2.6rem)}
+  .carte-chambre--phare .carte-chambre__titre{font-size:clamp(1.7rem,2.4vw,2.2rem)}
+  .chambres__piste .chambres__cellule .chambres__comble{display:none!important}
+}
+
+/* Activités : quatre familles, quatre colonnes sur grand écran, deux sur tablette */
+@media (min-width:1100px){.carte-activite{flex:0 1 calc((100% - 3 * var(--gouttiere)) / 4);min-width:0}}
+@media (min-width:561px) and (max-width:1099px){.carte-activite{flex:0 1 calc((100% - var(--gouttiere)) / 2)}}
+
+/* le courriel tient sur sa ligne */
+.carte-contact__valeur[href^="mailto"]{font-size:clamp(.95rem,1.25vw,1.1rem);overflow-wrap:normal;word-break:normal}
+
+/* Activités : ce sont des photos, pas des lavis ; un voile sombre en bas et le texte en blanc */
+.carte-activite__voile{background:linear-gradient(180deg,rgba(28,38,45,.15) 0%,rgba(28,38,45,.35) 40%,rgba(28,38,45,.86) 100%)}
+.carte-activite__embleme,.carte-activite__titre,.carte-activite__accroche,.carte-activite__compte,
+.carte-activite__pied .lien-fleche,.carte-activite:hover .carte-activite__pied .lien-fleche{color:#fff}
+.carte-activite__titre{font-family:var(--f-titre);font-weight:500;font-size:clamp(1.4rem,2vw,1.7rem)}
